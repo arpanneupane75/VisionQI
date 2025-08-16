@@ -108,7 +108,7 @@ vqa-live-system/
 ├── app.py                  # Streamlit frontend
 ├── backend.py              # VQA inference logic
 ├── requirements.txt        # Dependencies
-├── docs/                   # Screenshots and assets
+├── screenshots/                   # Screenshots and assets
 ├── README.md               # Documentation
 └── LICENSE                 # MIT License
 ```
@@ -120,7 +120,7 @@ vqa-live-system/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/vqa-live-system.git
+git clone https://github.com/arpanneupane75/VisionQI.git
 cd vqa-live-system
 ```
 
